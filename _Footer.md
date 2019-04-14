@@ -1,0 +1,1 @@
+**Copyright (c) The Glare Project 2019**
