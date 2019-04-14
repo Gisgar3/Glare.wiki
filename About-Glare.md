@@ -1,0 +1,3 @@
+**Glare** is a home-assistant and daily-briefing application that started its development at [**Hack Upstate XIII**](https://hackupstate.com/events/xiii). The development team behind **The Glare Project** consisted of 3 developers participating in the event.  
+
+**Glare** was originally intended to be developed using *Java*, but was later changed to *JavaScript (with Node.js and Electron)* to better help the development process.
